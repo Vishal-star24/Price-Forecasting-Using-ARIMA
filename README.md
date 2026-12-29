@@ -261,3 +261,15 @@ Interested in Data Science, Artificial Intelligence, Machine Learning, and Softw
 ## License
 
 This project is developed for educational and portfolio purposes.
+
+
+## Dashboard Preview
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 2. Monthly Price Forecast
+![Forecast Chart](screenshots/forecast-chart.png)
+
+### 3. Prediction Details
+![Prediction Table](screenshots/prediction-table.png)
