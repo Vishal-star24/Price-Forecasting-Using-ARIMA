@@ -1,0 +1,24 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Django
+django_api/db.sqlite3
+django_api/staticfiles/
+
+# Environment
+.env
+
+# Editor
+.vscode/
